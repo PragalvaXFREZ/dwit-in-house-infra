@@ -2,6 +2,8 @@
 
 Student-run infrastructure project under the R&D Department at Deerwalk Institute of Technology.
 
+**New here?** [Try two short browser exercises and find out how to join](START-HERE.md).
+
 ## Layout
 
 | Folder | What goes there |
